@@ -1,4 +1,4 @@
-# GRACIAS UKAY UKAY - Online Ukay Ordering System
+# Mini Circle Donuts Ordering System - Online Ukay Ordering System
 
 GRACIAS UKAY UKAY is a simple and user-friendly online ordering system for an ukay-ukay clothing business. Customers can browse products, view product details, add items to cart, place orders, choose delivery or pick-up, pay through Cash on Delivery or Manual GCash, and track their orders using a unique tracking code.
 
