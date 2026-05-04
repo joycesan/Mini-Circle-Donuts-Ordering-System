@@ -1,0 +1,41 @@
+# Environment / secrets
+.env
+.env.local
+.env.production
+*.key
+*.pem
+
+# Uploaded files
+assets/uploads/
+admin/assets/uploads/
+
+# Logs
+*.log
+logs/
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Dependencies / cache
+vendor/
+node_modules/
+.cache/
+
+# Backup / temporary files
+*.zip
+*.rar
+*.7z
+*.bak
+*.tmp
+*.old
+
+# Database backups
+*.sql
+*.sqlite
+*.db
